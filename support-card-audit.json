@@ -1,0 +1,2450 @@
+{
+  "generatedAt": "2026-12-17",
+  "total": 244,
+  "officialTextAvailable": 0,
+  "imageMissing": 0,
+  "implemented": 11,
+  "unsupported": 233,
+  "cards": [
+    {
+      "number": "hBP01-102",
+      "name": "アイドルマイク",
+      "type": "サポート・アイテム・LIMITED",
+      "imageFile": "cards-jpg/hBP01-102.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP01-103",
+      "name": "ゲーミングパソコン",
+      "type": "サポート・アイテム・LIMITED",
+      "imageFile": "cards-jpg/hBP01-103.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP01-104",
+      "name": "ふつうのパソコン",
+      "type": "サポート・アイテム",
+      "imageFile": "cards-jpg/hBP01-104.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": "normal_pc",
+      "status": "implemented"
+    },
+    {
+      "number": "hBP01-105",
+      "name": "ペンライト",
+      "type": "サポート・アイテム・LIMITED",
+      "imageFile": "cards-jpg/hBP01-105.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP01-106",
+      "name": "あとは任せた！",
+      "type": "サポート・イベント",
+      "imageFile": "cards-jpg/hBP01-106.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP01-107",
+      "name": "アンコール",
+      "type": "サポート・イベント",
+      "imageFile": "cards-jpg/hBP01-107.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP01-108",
+      "name": "じゃあ敵だね",
+      "type": "サポート・イベント・LIMITED",
+      "imageFile": "cards-jpg/hBP01-108.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": "switch_opponent_center",
+      "status": "implemented"
+    },
+    {
+      "number": "hBP01-109",
+      "name": "月と兎の物語",
+      "type": "サポート・イベント・LIMITED",
+      "imageFile": "cards-jpg/hBP01-109.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP01-110",
+      "name": "鈍器でぶっ叩くわよ！",
+      "type": "サポート・イベント・LIMITED",
+      "imageFile": "cards-jpg/hBP01-110.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP01-111",
+      "name": "ホロライブインドネシア3期生",
+      "type": "サポート・イベント・LIMITED",
+      "imageFile": "cards-jpg/hBP01-111.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP01-112",
+      "name": "わくわくいたずらタイム",
+      "type": "サポート・イベント",
+      "imageFile": "cards-jpg/hBP01-112.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP01-113",
+      "name": "Promise",
+      "type": "サポート・イベント・LIMITED",
+      "imageFile": "cards-jpg/hBP01-113.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP01-114",
+      "name": "石の斧",
+      "type": "サポート・ツール",
+      "imageFile": "cards-jpg/hBP01-114.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP01-115",
+      "name": "星街すいせいのマイク",
+      "type": "サポート・ツール",
+      "imageFile": "cards-jpg/hBP01-115.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP01-116",
+      "name": "うぱお",
+      "type": "サポート・マスコット",
+      "imageFile": "cards-jpg/hBP01-116.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP01-117",
+      "name": "フレンド",
+      "type": "サポート・マスコット",
+      "imageFile": "cards-jpg/hBP01-117.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP01-118",
+      "name": "あん肝",
+      "type": "サポート・マスコット",
+      "imageFile": "cards-jpg/hBP01-118.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP01-119",
+      "name": "ジョブズ",
+      "type": "サポート・マスコット",
+      "imageFile": "cards-jpg/hBP01-119.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP01-120",
+      "name": "がんも",
+      "type": "サポート・マスコット",
+      "imageFile": "cards-jpg/hBP01-120.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP01-121",
+      "name": "Kotori",
+      "type": "サポート・マスコット",
+      "imageFile": "cards-jpg/hBP01-121.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP01-122",
+      "name": "ロゼ隊",
+      "type": "サポート・ファン",
+      "imageFile": "cards-jpg/hBP01-122.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP01-123",
+      "name": "野うさぎ同盟",
+      "type": "サポート・ファン",
+      "imageFile": "cards-jpg/hBP01-123.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP01-124",
+      "name": "開拓者",
+      "type": "サポート・ファン",
+      "imageFile": "cards-jpg/hBP01-124.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP01-125",
+      "name": "KFP",
+      "type": "サポート・ファン",
+      "imageFile": "cards-jpg/hBP01-125.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP01-126",
+      "name": "座員",
+      "type": "サポート・ファン",
+      "imageFile": "cards-jpg/hBP01-126.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP02-075",
+      "name": "アイドルサインペン",
+      "type": "サポート・アイテム・LIMITED",
+      "imageFile": "cards-jpg/hBP02-075.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP02-076",
+      "name": "カスタムパソコン",
+      "type": "サポート・アイテム",
+      "imageFile": "cards-jpg/hBP02-076.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP02-077",
+      "name": "レトロパソコン",
+      "type": "サポート・アイテム・LIMITED",
+      "imageFile": "cards-jpg/hBP02-077.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP02-078",
+      "name": "かなた建設",
+      "type": "サポート・イベント・LIMITED",
+      "imageFile": "cards-jpg/hBP02-078.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP02-079",
+      "name": "爆発の魔法",
+      "type": "サポート・イベント",
+      "imageFile": "cards-jpg/hBP02-079.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP02-080",
+      "name": "秘密結社holoX",
+      "type": "サポート・イベント・LIMITED",
+      "imageFile": "cards-jpg/hBP02-080.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP02-081",
+      "name": "ホロライブ インドネシア2期生",
+      "type": "サポート・イベント・LIMITED",
+      "imageFile": "cards-jpg/hBP02-081.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP02-082",
+      "name": "ホロライブゲーマーズ",
+      "type": "サポート・イベント・LIMITED",
+      "imageFile": "cards-jpg/hBP02-082.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP02-083",
+      "name": "魔法のタンス",
+      "type": "サポート・イベント",
+      "imageFile": "cards-jpg/hBP02-083.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP02-084",
+      "name": "みっころね24",
+      "type": "サポート・イベント・LIMITED",
+      "imageFile": "cards-jpg/hBP02-084.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP02-085",
+      "name": "HOLOLIVE FANTASY",
+      "type": "サポート・イベント・LIMITED",
+      "imageFile": "cards-jpg/hBP02-085.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP02-086",
+      "name": "ホロスパークリング",
+      "type": "サポート・ツール",
+      "imageFile": "cards-jpg/hBP02-086.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP02-087",
+      "name": "紫咲シオンの魔法のステッキ",
+      "type": "サポート・ツール",
+      "imageFile": "cards-jpg/hBP02-087.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP02-088",
+      "name": "森カリオペの鎌",
+      "type": "サポート・ツール",
+      "imageFile": "cards-jpg/hBP02-088.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP02-089",
+      "name": "おるやんけ",
+      "type": "サポート・マスコット",
+      "imageFile": "cards-jpg/hBP02-089.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP02-090",
+      "name": "ネジマキツネ",
+      "type": "サポート・マスコット",
+      "imageFile": "cards-jpg/hBP02-090.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP02-091",
+      "name": "フブチュン",
+      "type": "サポート・マスコット",
+      "imageFile": "cards-jpg/hBP02-091.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP02-092",
+      "name": "フブラ",
+      "type": "サポート・マスコット",
+      "imageFile": "cards-jpg/hBP02-092.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP02-093",
+      "name": "ミテイル",
+      "type": "サポート・マスコット",
+      "imageFile": "cards-jpg/hBP02-093.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP02-094",
+      "name": "Tatang",
+      "type": "サポート・マスコット",
+      "imageFile": "cards-jpg/hBP02-094.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP02-095",
+      "name": "ドクロくん",
+      "type": "サポート・マスコット",
+      "imageFile": "cards-jpg/hBP02-095.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP02-096",
+      "name": "イヌ",
+      "type": "サポート・マスコット",
+      "imageFile": "cards-jpg/hBP02-096.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP02-097",
+      "name": "UDIN",
+      "type": "サポート・マスコット",
+      "imageFile": "cards-jpg/hBP02-097.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP02-098",
+      "name": "Death-sensei",
+      "type": "サポート・マスコット",
+      "imageFile": "cards-jpg/hBP02-098.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP02-099",
+      "name": "すこん部",
+      "type": "サポート・ファン",
+      "imageFile": "cards-jpg/hBP02-099.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP02-100",
+      "name": "白銀聖騎士団",
+      "type": "サポート・ファン",
+      "imageFile": "cards-jpg/hBP02-100.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP02-101",
+      "name": "ミオファ",
+      "type": "サポート・ファン",
+      "imageFile": "cards-jpg/hBP02-101.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP02-102",
+      "name": "塩っ子",
+      "type": "サポート・ファン",
+      "imageFile": "cards-jpg/hBP02-102.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP03-084",
+      "name": "ゴージャスパソコン",
+      "type": "サポート・アイテム・LIMITED",
+      "imageFile": "cards-jpg/hBP03-084.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP03-085",
+      "name": "スーパーパソコン",
+      "type": "サポート・アイテム・LIMITED",
+      "imageFile": "cards-jpg/hBP03-085.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP03-086",
+      "name": "デュアルモニターパソコン",
+      "type": "サポート・アイテム・LIMITED",
+      "imageFile": "cards-jpg/hBP03-086.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP03-087",
+      "name": "コールアンドレスポンス",
+      "type": "サポート・イベント",
+      "imageFile": "cards-jpg/hBP03-087.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP03-088",
+      "name": "凸待ち",
+      "type": "サポート・イベント・LIMITED",
+      "imageFile": "cards-jpg/hBP03-088.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP03-089",
+      "name": "ファンミーティング",
+      "type": "サポート・イベント・LIMITED",
+      "imageFile": "cards-jpg/hBP03-089.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP03-090",
+      "name": "ホロライブ言えるかな？",
+      "type": "サポート・イベント",
+      "imageFile": "cards-jpg/hBP03-090.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP03-091",
+      "name": "ホロライブインドネシア1期生",
+      "type": "サポート・イベント・LIMITED",
+      "imageFile": "cards-jpg/hBP03-091.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP03-092",
+      "name": "ホロライブ0期生",
+      "type": "サポート・イベント・LIMITED",
+      "imageFile": "cards-jpg/hBP03-092.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP03-093",
+      "name": "ホロライブ4期生",
+      "type": "サポート・イベント・LIMITED",
+      "imageFile": "cards-jpg/hBP03-093.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP03-094",
+      "name": "FPS配信",
+      "type": "サポート・イベント・LIMITED",
+      "imageFile": "cards-jpg/hBP03-094.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP03-095",
+      "name": "ホロキャップ",
+      "type": "サポート・ツール",
+      "imageFile": "cards-jpg/hBP03-095.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP03-096",
+      "name": "ライフル",
+      "type": "サポート・ツール",
+      "imageFile": "cards-jpg/hBP03-096.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP03-097",
+      "name": "リコーダー",
+      "type": "サポート・ツール",
+      "imageFile": "cards-jpg/hBP03-097.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP03-098",
+      "name": "金時",
+      "type": "サポート・マスコット",
+      "imageFile": "cards-jpg/hBP03-098.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP03-099",
+      "name": "マグチ",
+      "type": "サポート・マスコット",
+      "imageFile": "cards-jpg/hBP03-099.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP03-100",
+      "name": "ペロ",
+      "type": "サポート・マスコット",
+      "imageFile": "cards-jpg/hBP03-100.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP03-101",
+      "name": "ビビ",
+      "type": "サポート・マスコット",
+      "imageFile": "cards-jpg/hBP03-101.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP03-102",
+      "name": "フトイヌ",
+      "type": "サポート・マスコット",
+      "imageFile": "cards-jpg/hBP03-102.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP03-103",
+      "name": "ホソイヌ",
+      "type": "サポート・マスコット",
+      "imageFile": "cards-jpg/hBP03-103.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP03-104",
+      "name": "Riscot",
+      "type": "サポート・マスコット",
+      "imageFile": "cards-jpg/hBP03-104.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP03-105",
+      "name": "ルーナイト",
+      "type": "サポート・ファン",
+      "imageFile": "cards-jpg/hBP03-105.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP03-106",
+      "name": "SSRB",
+      "type": "サポート・ファン",
+      "imageFile": "cards-jpg/hBP03-106.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP03-107",
+      "name": "35P",
+      "type": "サポート・ファン",
+      "imageFile": "cards-jpg/hBP03-107.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP03-108",
+      "name": "はあとん",
+      "type": "サポート・ファン",
+      "imageFile": "cards-jpg/hBP03-108.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP03-109",
+      "name": "Ruffians",
+      "type": "サポート・ファン",
+      "imageFile": "cards-jpg/hBP03-109.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP03-110",
+      "name": "ろぼさー",
+      "type": "サポート・ファン",
+      "imageFile": "cards-jpg/hBP03-110.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP03-111",
+      "name": "ころねすきー",
+      "type": "サポート・ファン",
+      "imageFile": "cards-jpg/hBP03-111.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP03-112",
+      "name": "わためいと",
+      "type": "サポート・ファン",
+      "imageFile": "cards-jpg/hBP03-112.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP03-113",
+      "name": "Risuners",
+      "type": "サポート・ファン",
+      "imageFile": "cards-jpg/hBP03-113.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP04-089",
+      "name": "ツートンカラーパソコン",
+      "type": "サポート・アイテム・LIMITED",
+      "imageFile": "cards-jpg/hBP04-089.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP04-090",
+      "name": "作業用パソコン",
+      "type": "サポート・アイテム・LIMITED",
+      "imageFile": "cards-jpg/hBP04-090.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP04-092",
+      "name": "ねぽらぼ",
+      "type": "サポート・イベント・LIMITED",
+      "imageFile": "cards-jpg/hBP04-092.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP04-093",
+      "name": "ホロライブ2期生",
+      "type": "サポート・イベント・LIMITED",
+      "imageFile": "cards-jpg/hBP04-093.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP04-094",
+      "name": "まいたけダンス",
+      "type": "サポート・イベント",
+      "imageFile": "cards-jpg/hBP04-094.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP04-095",
+      "name": "マスコットキャッチャー",
+      "type": "サポート・イベント・LIMITED",
+      "imageFile": "cards-jpg/hBP04-095.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP04-096",
+      "name": "Advent",
+      "type": "サポート・イベント・LIMITED",
+      "imageFile": "cards-jpg/hBP04-096.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP04-097",
+      "name": "緑の試験管",
+      "type": "サポート・ツール",
+      "imageFile": "cards-jpg/hBP04-097.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP04-098",
+      "name": "鍛冶ハンマー",
+      "type": "サポート・ツール",
+      "imageFile": "cards-jpg/hBP04-098.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP04-099",
+      "name": "古代武器",
+      "type": "サポート・ツール",
+      "imageFile": "cards-jpg/hBP04-099.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP04-100",
+      "name": "ココロ",
+      "type": "サポート・マスコット",
+      "imageFile": "cards-jpg/hBP04-100.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP04-101",
+      "name": "だいふく",
+      "type": "サポート・マスコット",
+      "imageFile": "cards-jpg/hBP04-101.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP04-102",
+      "name": "やめなー",
+      "type": "サポート・マスコット",
+      "imageFile": "cards-jpg/hBP04-102.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP04-103",
+      "name": "カラス",
+      "type": "サポート・マスコット",
+      "imageFile": "cards-jpg/hBP04-103.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP04-104",
+      "name": "スバルドダック",
+      "type": "サポート・マスコット",
+      "imageFile": "cards-jpg/hBP04-104.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP04-105",
+      "name": "こよりの助手くん",
+      "type": "サポート・ファン",
+      "imageFile": "cards-jpg/hBP04-105.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP04-106",
+      "name": "雪民",
+      "type": "サポート・ファン",
+      "imageFile": "cards-jpg/hBP04-106.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP05-074",
+      "name": "フレンドリーパソコン",
+      "type": "サポート・アイテム",
+      "imageFile": "cards-jpg/hBP05-074.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": "friendly_pc",
+      "status": "implemented"
+    },
+    {
+      "number": "hBP05-075",
+      "name": "牛丼",
+      "type": "サポート・イベント",
+      "imageFile": "cards-jpg/hBP05-075.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP05-076",
+      "name": "ちょこのビーフストロガノフ",
+      "type": "サポート・イベント",
+      "imageFile": "cards-jpg/hBP05-076.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP05-077",
+      "name": "バカタレサーカス",
+      "type": "サポート・イベント・LIMITED",
+      "imageFile": "cards-jpg/hBP05-077.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP05-078",
+      "name": "晩酌配信",
+      "type": "サポート・イベント・LIMITED",
+      "imageFile": "cards-jpg/hBP05-078.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP05-079",
+      "name": "み俺恥",
+      "type": "サポート・イベント・LIMITED",
+      "imageFile": "cards-jpg/hBP05-079.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP05-080",
+      "name": "SorAZセレブレーション",
+      "type": "サポート・イベント・LIMITED",
+      "imageFile": "cards-jpg/hBP05-080.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": "soraz_celebration",
+      "status": "implemented"
+    },
+    {
+      "number": "hBP05-081",
+      "name": "白銀ノエルのメイス",
+      "type": "サポート・ツール",
+      "imageFile": "cards-jpg/hBP05-081.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP05-082",
+      "name": "アキ・ローゼンタールの斧",
+      "type": "サポート・ツール",
+      "imageFile": "cards-jpg/hBP05-082.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP05-083",
+      "name": "ネリッサ・レイヴンクロフトの杖",
+      "type": "サポート・ツール",
+      "imageFile": "cards-jpg/hBP05-083.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP05-084",
+      "name": "角巻わためのハープ",
+      "type": "サポート・ツール",
+      "imageFile": "cards-jpg/hBP05-084.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP05-085",
+      "name": "みこだにぇー",
+      "type": "サポート・マスコット",
+      "imageFile": "cards-jpg/hBP05-085.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP05-086",
+      "name": "Cilus",
+      "type": "サポート・マスコット",
+      "imageFile": "cards-jpg/hBP05-086.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP05-087",
+      "name": "Jailbird",
+      "type": "サポート・ファン",
+      "imageFile": "cards-jpg/hBP05-087.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP06-085",
+      "name": "フェイバリットパソコン",
+      "type": "サポート・アイテム・LIMITED",
+      "imageFile": "cards-jpg/hBP06-085.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP06-086",
+      "name": "愛情いっぱい召し上がれ♪",
+      "type": "サポート・イベント・LIMITED",
+      "imageFile": "cards-jpg/hBP06-086.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP06-087",
+      "name": "しめじダンス",
+      "type": "サポート・イベント",
+      "imageFile": "cards-jpg/hBP06-087.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP06-088",
+      "name": "ドッキリうさぎ",
+      "type": "サポート・イベント・LIMITED",
+      "imageFile": "cards-jpg/hBP06-088.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP06-089",
+      "name": "ドローイングストリーム",
+      "type": "サポート・イベント・LIMITED",
+      "imageFile": "cards-jpg/hBP06-089.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP06-090",
+      "name": "ブルームステージ",
+      "type": "サポート・イベント・LIMITED",
+      "imageFile": "cards-jpg/hBP06-090.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": "bloom_stage",
+      "status": "implemented"
+    },
+    {
+      "number": "hBP06-091",
+      "name": "ホロライブ1期生",
+      "type": "サポート・イベント・LIMITED",
+      "imageFile": "cards-jpg/hBP06-091.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP06-092",
+      "name": "マヨネーズちゅっちゅっ",
+      "type": "サポート・イベント",
+      "imageFile": "cards-jpg/hBP06-092.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP06-093",
+      "name": "山田ルイ54世",
+      "type": "サポート・イベント・LIMITED",
+      "imageFile": "cards-jpg/hBP06-093.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP06-094",
+      "name": "ワークアウト",
+      "type": "サポート・イベント・LIMITED",
+      "imageFile": "cards-jpg/hBP06-094.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP06-095",
+      "name": "IDENTIFY -AREA 15-",
+      "type": "サポート・イベント・LIMITED",
+      "imageFile": "cards-jpg/hBP06-095.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": "identify_area_15",
+      "status": "implemented"
+    },
+    {
+      "number": "hBP06-096",
+      "name": "2人あわせてラムダック！",
+      "type": "サポート・イベント・LIMITED",
+      "imageFile": "cards-jpg/hBP06-096.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP06-097",
+      "name": "カワイイスタジャン",
+      "type": "サポート・ツール",
+      "imageFile": "cards-jpg/hBP06-097.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP06-098",
+      "name": "鬼神刀「阿修羅」",
+      "type": "サポート・ツール",
+      "imageFile": "cards-jpg/hBP06-098.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP06-099",
+      "name": "ゆび",
+      "type": "サポート・ツール",
+      "imageFile": "cards-jpg/hBP06-099.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP06-100",
+      "name": "Chattino",
+      "type": "サポート・マスコット",
+      "imageFile": "cards-jpg/hBP06-100.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP06-101",
+      "name": "ムーナびと",
+      "type": "サポート・マスコット",
+      "imageFile": "cards-jpg/hBP06-101.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP06-102",
+      "name": "えびふらいおん",
+      "type": "サポート・マスコット",
+      "imageFile": "cards-jpg/hBP06-102.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP06-103",
+      "name": "まつりす",
+      "type": "サポート・ファン",
+      "imageFile": "cards-jpg/hBP06-103.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP06-104",
+      "name": "スバ友",
+      "type": "サポート・ファン",
+      "imageFile": "cards-jpg/hBP06-104.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP07-091",
+      "name": "ライブスタッフ",
+      "type": "サポート・スタッフ",
+      "imageFile": "cards-jpg/hBP07-091.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP07-092",
+      "name": "アーカイブパソコン",
+      "type": "サポート・アイテム・LIMITED",
+      "imageFile": "cards-jpg/hBP07-092.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP07-093",
+      "name": "うまみー！",
+      "type": "サポート・イベント",
+      "imageFile": "cards-jpg/hBP07-093.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP07-094",
+      "name": "ギリわるロボ",
+      "type": "サポート・イベント・LIMITED",
+      "imageFile": "cards-jpg/hBP07-094.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": "giri_waru",
+      "status": "implemented"
+    },
+    {
+      "number": "hBP07-095",
+      "name": "クロスインパクト",
+      "type": "サポート・イベント・LIMITED",
+      "imageFile": "cards-jpg/hBP07-095.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP07-096",
+      "name": "ちゃま旅",
+      "type": "サポート・イベント",
+      "imageFile": "cards-jpg/hBP07-096.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP07-097",
+      "name": "時の支配者 -Promise-",
+      "type": "サポート・イベント・LIMITED",
+      "imageFile": "cards-jpg/hBP07-097.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": "promise_search",
+      "status": "implemented"
+    },
+    {
+      "number": "hBP07-098",
+      "name": "ビッグゴッドミオーンの占い",
+      "type": "サポート・イベント・LIMITED",
+      "imageFile": "cards-jpg/hBP07-098.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP07-099",
+      "name": "ブヒー！",
+      "type": "サポート・イベント・LIMITED",
+      "imageFile": "cards-jpg/hBP07-099.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP07-100",
+      "name": "フロンティアスピリット",
+      "type": "サポート・イベント",
+      "imageFile": "cards-jpg/hBP07-100.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP07-101",
+      "name": "ASMRマイク",
+      "type": "サポート・ツール",
+      "imageFile": "cards-jpg/hBP07-101.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP07-102",
+      "name": "角巻わためのハンマー",
+      "type": "サポート・ツール",
+      "imageFile": "cards-jpg/hBP07-102.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP07-103",
+      "name": "ギラファノコギリクワガタ",
+      "type": "サポート・ツール",
+      "imageFile": "cards-jpg/hBP07-103.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP07-104",
+      "name": "Thorn",
+      "type": "サポート・ツール",
+      "imageFile": "cards-jpg/hBP07-104.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP07-105",
+      "name": "BAZO",
+      "type": "サポート・マスコット",
+      "imageFile": "cards-jpg/hBP07-105.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP07-106",
+      "name": "ハトタウロス",
+      "type": "サポート・マスコット",
+      "imageFile": "cards-jpg/hBP07-106.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP07-107",
+      "name": "Boros",
+      "type": "サポート・マスコット",
+      "imageFile": "cards-jpg/hBP07-107.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP07-108",
+      "name": "Zecretary",
+      "type": "サポート・ファン",
+      "imageFile": "cards-jpg/hBP07-108.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP07-109",
+      "name": "Kronies",
+      "type": "サポート・ファン",
+      "imageFile": "cards-jpg/hBP07-109.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP07-110",
+      "name": "ねっ子",
+      "type": "サポート・ファン",
+      "imageFile": "cards-jpg/hBP07-110.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP08-090",
+      "name": "エレガントパソコン",
+      "type": "サポート・アイテム・LIMITED",
+      "imageFile": "cards-jpg/hBP08-090.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP08-091",
+      "name": "クリエイターパソコン",
+      "type": "サポート・アイテム",
+      "imageFile": "cards-jpg/hBP08-091.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP08-092",
+      "name": "思い出のドーナツショップ",
+      "type": "サポート・イベント・LIMITED",
+      "imageFile": "cards-jpg/hBP08-092.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP08-093",
+      "name": "ちょこのなすユッケ",
+      "type": "サポート・イベント",
+      "imageFile": "cards-jpg/hBP08-093.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP08-094",
+      "name": "パパは仕事を辞める",
+      "type": "サポート・イベント・LIMITED",
+      "imageFile": "cards-jpg/hBP08-094.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP08-095",
+      "name": "破滅の呪文",
+      "type": "サポート・イベント・LIMITED",
+      "imageFile": "cards-jpg/hBP08-095.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP08-096",
+      "name": "優しいモンスター",
+      "type": "サポート・イベント・LIMITED",
+      "imageFile": "cards-jpg/hBP08-096.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP08-097",
+      "name": "りっちしょこらのハンバーグ",
+      "type": "サポート・イベント",
+      "imageFile": "cards-jpg/hBP08-097.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP08-098",
+      "name": "hololive Mythology",
+      "type": "サポート・イベント・LIMITED",
+      "imageFile": "cards-jpg/hBP08-098.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP08-099",
+      "name": "HOLOTORI",
+      "type": "サポート・イベント",
+      "imageFile": "cards-jpg/hBP08-099.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP08-100",
+      "name": "Myth",
+      "type": "サポート・イベント・LIMITED",
+      "imageFile": "cards-jpg/hBP08-100.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP08-102",
+      "name": "クールなパーカー",
+      "type": "サポート・ツール",
+      "imageFile": "cards-jpg/hBP08-102.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP08-103",
+      "name": "ホロマント",
+      "type": "サポート・ツール",
+      "imageFile": "cards-jpg/hBP08-103.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP08-104",
+      "name": "けはい",
+      "type": "サポート・ツール",
+      "imageFile": "cards-jpg/hBP08-104.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP08-105",
+      "name": "Bloom＆Gloom",
+      "type": "サポート・マスコット",
+      "imageFile": "cards-jpg/hBP08-105.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP08-106",
+      "name": "GuyRyS",
+      "type": "サポート・ファン",
+      "imageFile": "cards-jpg/hBP08-106.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP08-107",
+      "name": "Otomo",
+      "type": "サポート・ファン",
+      "imageFile": "cards-jpg/hBP08-107.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP08-108",
+      "name": "いたずらなRuffians",
+      "type": "サポート・ファン",
+      "imageFile": "cards-jpg/hBP08-108.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP08-109",
+      "name": "ルイ友",
+      "type": "サポート・ファン",
+      "imageFile": "cards-jpg/hBP08-109.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP08-110",
+      "name": "Takodachi",
+      "type": "サポート・ファン",
+      "imageFile": "cards-jpg/hBP08-110.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP09-090",
+      "name": "コラボパソコン",
+      "type": "サポート・アイテム",
+      "imageFile": "cards-jpg/hBP09-090.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP09-091",
+      "name": "あずいろ BESTIE DAYS",
+      "type": "サポート・イベント・LIMITED",
+      "imageFile": "cards-jpg/hBP09-091.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP09-092",
+      "name": "雨の日ヴィヴィ",
+      "type": "サポート・イベント・LIMITED",
+      "imageFile": "cards-jpg/hBP09-092.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP09-093",
+      "name": "応援するホロリス",
+      "type": "サポート・イベント",
+      "imageFile": "cards-jpg/hBP09-093.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP09-094",
+      "name": "大空警察",
+      "type": "サポート・イベント・LIMITED",
+      "imageFile": "cards-jpg/hBP09-094.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP09-095",
+      "name": "君に乾杯",
+      "type": "サポート・イベント",
+      "imageFile": "cards-jpg/hBP09-095.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP09-096",
+      "name": "コンコ コンコンコ コンコンコン",
+      "type": "サポート・イベント",
+      "imageFile": "cards-jpg/hBP09-096.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP09-097",
+      "name": "コンビプレイ",
+      "type": "サポート・イベント・LIMITED",
+      "imageFile": "cards-jpg/hBP09-097.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP09-098",
+      "name": "スイカバブル",
+      "type": "サポート・イベント・LIMITED",
+      "imageFile": "cards-jpg/hBP09-098.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP09-099",
+      "name": "スピード違反",
+      "type": "サポート・イベント",
+      "imageFile": "cards-jpg/hBP09-099.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP09-100",
+      "name": "ノエルの特盛牛丼",
+      "type": "サポート・イベント",
+      "imageFile": "cards-jpg/hBP09-100.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP09-101",
+      "name": "バカ！変態！うるさーい！もう知らなーい！",
+      "type": "サポート・イベント・LIMITED",
+      "imageFile": "cards-jpg/hBP09-101.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP09-102",
+      "name": "ばんちょーダンス",
+      "type": "サポート・イベント・LIMITED",
+      "imageFile": "cards-jpg/hBP09-102.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP09-103",
+      "name": "変な動き",
+      "type": "サポート・イベント・LIMITED",
+      "imageFile": "cards-jpg/hBP09-103.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP09-104",
+      "name": "ホロライブ体力王決定戦",
+      "type": "サポート・イベント・LIMITED",
+      "imageFile": "cards-jpg/hBP09-104.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP09-105",
+      "name": "BIG3",
+      "type": "サポート・イベント・LIMITED",
+      "imageFile": "cards-jpg/hBP09-105.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP09-106",
+      "name": "カエラが作ったホロシールド",
+      "type": "サポート・ツール",
+      "imageFile": "cards-jpg/hBP09-106.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP09-107",
+      "name": "カエラが作ったホロソード",
+      "type": "サポート・ツール",
+      "imageFile": "cards-jpg/hBP09-107.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP09-108",
+      "name": "常闇トワのブレイクマイク",
+      "type": "サポート・ツール",
+      "imageFile": "cards-jpg/hBP09-108.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP09-109",
+      "name": "メイクアップ",
+      "type": "サポート・ツール",
+      "imageFile": "cards-jpg/hBP09-109.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP09-110",
+      "name": "雪夜月",
+      "type": "サポート・ツール",
+      "imageFile": "cards-jpg/hBP09-110.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hBP09-111",
+      "name": "Pemaloe",
+      "type": "サポート・ファン",
+      "imageFile": "cards-jpg/hBP09-111.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hEB01-025",
+      "name": "サマーパソコン",
+      "type": "サポート・アイテム",
+      "imageFile": "cards-jpg/hEB01-025.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hEB01-026",
+      "name": "クマリン",
+      "type": "サポート・イベント・LIMITED",
+      "imageFile": "cards-jpg/hEB01-026.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hEB01-027",
+      "name": "サマーライブ",
+      "type": "サポート・イベント・LIMITED",
+      "imageFile": "cards-jpg/hEB01-027.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hEB01-028",
+      "name": "スイカ割り",
+      "type": "サポート・イベント・LIMITED",
+      "imageFile": "cards-jpg/hEB01-028.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hEB01-029",
+      "name": "スプラッシュシュート",
+      "type": "サポート・イベント",
+      "imageFile": "cards-jpg/hEB01-029.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hEB01-030",
+      "name": "ホロライブ・サマー",
+      "type": "サポート・イベント・LIMITED",
+      "imageFile": "cards-jpg/hEB01-030.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hEB01-031",
+      "name": "水遊び",
+      "type": "サポート・イベント",
+      "imageFile": "cards-jpg/hEB01-031.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hEB01-032",
+      "name": "STAR STAR☆T",
+      "type": "サポート・イベント・LIMITED",
+      "imageFile": "cards-jpg/hEB01-032.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hEB01-033",
+      "name": "ビーチボール",
+      "type": "サポート・ツール",
+      "imageFile": "cards-jpg/hEB01-033.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hEB01-034",
+      "name": "なんでも爆解！",
+      "type": "サポート・ツール",
+      "imageFile": "cards-jpg/hEB01-034.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hPR-002",
+      "name": "ReGLOSS",
+      "type": "サポート・イベント・LIMITED",
+      "imageFile": "cards-jpg/hPR-002.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hSD01-016",
+      "name": "春先のどか",
+      "type": "サポート・スタッフ・LIMITED",
+      "imageFile": "cards-jpg/hSD01-016.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hSD01-017",
+      "name": "マネちゃん",
+      "type": "サポート・スタッフ・LIMITED",
+      "imageFile": "cards-jpg/hSD01-017.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": "manager_draw",
+      "status": "implemented"
+    },
+    {
+      "number": "hSD01-018",
+      "name": "サブパソコン",
+      "type": "サポート・アイテム",
+      "imageFile": "cards-jpg/hSD01-018.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": "sub_pc",
+      "status": "implemented"
+    },
+    {
+      "number": "hSD01-019",
+      "name": "スゴイパソコン",
+      "type": "サポート・アイテム・LIMITED",
+      "imageFile": "cards-jpg/hSD01-019.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hSD01-020",
+      "name": "ホロリスの輪",
+      "type": "サポート・イベント",
+      "imageFile": "cards-jpg/hSD01-020.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hSD01-021",
+      "name": "First Gravity",
+      "type": "サポート・イベント・LIMITED",
+      "imageFile": "cards-jpg/hSD01-021.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hSD02-012",
+      "name": "いろはにほへっと あやふぶみ",
+      "type": "サポート・イベント・LIMITED",
+      "imageFile": "cards-jpg/hSD02-012.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hSD02-013",
+      "name": "阿修羅＆羅刹",
+      "type": "サポート・ツール",
+      "imageFile": "cards-jpg/hSD02-013.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hSD02-014",
+      "name": "ぽよ余",
+      "type": "サポート・マスコット",
+      "imageFile": "cards-jpg/hSD02-014.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hSD03-012",
+      "name": "泥棒建設",
+      "type": "サポート・イベント・LIMITED",
+      "imageFile": "cards-jpg/hSD03-012.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hSD03-013",
+      "name": "おかにゃん",
+      "type": "サポート・マスコット",
+      "imageFile": "cards-jpg/hSD03-013.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hSD03-014",
+      "name": "おにぎりゃー",
+      "type": "サポート・ファン",
+      "imageFile": "cards-jpg/hSD03-014.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hSD04-012",
+      "name": "スバちょこルーナ",
+      "type": "サポート・イベント・LIMITED",
+      "imageFile": "cards-jpg/hSD04-012.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hSD04-013",
+      "name": "ちょこのオムライス",
+      "type": "サポート・イベント",
+      "imageFile": "cards-jpg/hSD04-013.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hSD04-014",
+      "name": "しょこら",
+      "type": "サポート・マスコット",
+      "imageFile": "cards-jpg/hSD04-014.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hSD05-014",
+      "name": "ばんぺん",
+      "type": "サポート・マスコット",
+      "imageFile": "cards-jpg/hSD05-014.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hSD06-011",
+      "name": "ﾁｬｷ丸",
+      "type": "サポート・ツール",
+      "imageFile": "cards-jpg/hSD06-011.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hSD06-012",
+      "name": "ぽこべぇ",
+      "type": "サポート・マスコット",
+      "imageFile": "cards-jpg/hSD06-012.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hSD07-014",
+      "name": "不知火建設",
+      "type": "サポート・イベント・LIMITED",
+      "imageFile": "cards-jpg/hSD07-014.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hSD07-015",
+      "name": "エルフレンド",
+      "type": "サポート・ファン",
+      "imageFile": "cards-jpg/hSD07-015.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hSD10-011",
+      "name": "WHAT'S UP!!!!! KEEEEEP GROWING!!!!!",
+      "type": "サポート・イベント・LIMITED",
+      "imageFile": "cards-jpg/hSD10-011.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hSD10-012",
+      "name": "FLOW GLOW",
+      "type": "サポート・イベント・LIMITED",
+      "imageFile": "cards-jpg/hSD10-012.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hSD10-013",
+      "name": "ふぐ太郎",
+      "type": "サポート・ツール",
+      "imageFile": "cards-jpg/hSD10-013.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hSD12-015",
+      "name": "脱獄を果たした共犯者たち",
+      "type": "サポート・イベント",
+      "imageFile": "cards-jpg/hSD12-015.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hSD12-016",
+      "name": "GEOW",
+      "type": "サポート・マスコット",
+      "imageFile": "cards-jpg/hSD12-016.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hSD13-016",
+      "name": "Justice",
+      "type": "サポート・イベント・LIMITED",
+      "imageFile": "cards-jpg/hSD13-016.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hSD13-017",
+      "name": "JUSTICE, JUST LIKE THAT!!!!",
+      "type": "サポート・イベント・LIMITED",
+      "imageFile": "cards-jpg/hSD13-017.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hSD13-018",
+      "name": "Popo",
+      "type": "サポート・マスコット",
+      "imageFile": "cards-jpg/hSD13-018.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hSD14-010",
+      "name": "holoAN",
+      "type": "サポート・スタッフ・LIMITED",
+      "imageFile": "cards-jpg/hSD14-010.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": "holoan",
+      "status": "implemented"
+    },
+    {
+      "number": "hSD14-011",
+      "name": "ありよりのアリゲーター",
+      "type": "サポート・マスコット",
+      "imageFile": "cards-jpg/hSD14-011.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hSD15-010",
+      "name": "まつたけダンス",
+      "type": "サポート・イベント",
+      "imageFile": "cards-jpg/hSD15-010.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hSD17-010",
+      "name": "ステラ",
+      "type": "サポート・イベント",
+      "imageFile": "cards-jpg/hSD17-010.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hSD19-010",
+      "name": "ごきげんカレー",
+      "type": "サポート・イベント",
+      "imageFile": "cards-jpg/hSD19-010.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hSD20-012",
+      "name": "アソビ★まわり隊！",
+      "type": "サポート・イベント・LIMITED",
+      "imageFile": "cards-jpg/hSD20-012.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hSD20-013",
+      "name": "ぐるぐるTIME！",
+      "type": "サポート・イベント・LIMITED",
+      "imageFile": "cards-jpg/hSD20-013.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hSD20-014",
+      "name": "百灯キョーコの拡声器",
+      "type": "サポート・ツール",
+      "imageFile": "cards-jpg/hSD20-014.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    },
+    {
+      "number": "hSD21-008",
+      "name": "熱千めらの拍子木",
+      "type": "サポート・ツール",
+      "imageFile": "cards-jpg/hSD21-008.jpg",
+      "imageExists": true,
+      "officialTextAvailable": false,
+      "simulatorEffect": null,
+      "status": "safely-disabled-unimplemented"
+    }
+  ]
+}
