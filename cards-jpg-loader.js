@@ -6,7 +6,11 @@
 (() => {
   'use strict';
 
+<<<<<<< Updated upstream
   const manifestUrl = new URL('./cards-jpg-manifest.json?v=normal-pc-base-20261217-1', document.baseURI).href;
+=======
+  const manifestUrl = new URL('./cards-jpg-manifest.json', document.baseURI).href;
+>>>>>>> Stashed changes
   const colors = {'白':'white','緑':'green','赤':'red','青':'blue','紫':'purple','黄':'yellow','◇':'colorless'};
   const levels = {'Debut':1,'1st':2,'2nd':3};
   const kinds = new Set(['oshi','holomem','support','cheer']);

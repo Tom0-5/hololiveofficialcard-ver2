@@ -3240,8 +3240,13 @@
       "keywordText": "",
       "artsText": "",
       "extraText": "",
+<<<<<<< Updated upstream
       "imageFile": "cards-jpg/hBP01-104-base.jpg",
       "sourceUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP01/hBP01-104_C.png",
+=======
+      "imageFile": "cards-jpg/hBP01-104.jpg",
+      "sourceUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD19/hBP01-104_07_C.png",
+>>>>>>> Stashed changes
       "existingInProject": true,
       "product": "ブースターパック「ブルーミングレディアンス」",
       "rarity": "C",
